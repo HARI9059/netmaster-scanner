@@ -1,0 +1,6 @@
+PyYAML>=6.0
+rich>=13.0
+typer>=0.12
+Jinja2>=3.1
+requests>=2.31
+tabulate>=0.9

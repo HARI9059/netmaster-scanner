@@ -221,3 +221,82 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Master Pentest - local data and sensitive results
+logs/*
+!logs/.gitkeep
+
+reports/*
+!reports/.gitkeep
+
+evidence/*
+!evidence/.gitkeep
+
+# Local scope and configuration
+config/scope.local.txt
+config/settings.local.yaml
+
+# Scan output files
+*.nmap
+*.gnmap
+*.pcap
+*.pcapng
+*.har
+
+# Credentials and private keys
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+.DS_Store
+
+# Python virtual environments
+.venv/
+venv/
+
+# IDE and editor files
+.vscode/
+.idea/
+
+# Python testing and coverage
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environment secrets
+.env.*
+!.env.example
+
+# SSH private keys
+*.pub
+# Uncomment only if you intentionally want to ignore all public keys too
+
+# Database and local state
+*.db
+*.sqlite3
+
+# Generated reports
+
+# Backup files
+*~
+# Generated Python packaging metadata
+*.egg-info/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Temporary project backups
+*.save
+backup_before_dynamic_scope/
+
+# Local Python virtual environment
+.venv/

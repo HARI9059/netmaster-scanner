@@ -1,0 +1,22 @@
+application:
+  name: "Hari Master Network Pentesting"
+  version: "0.1.0"
+
+safety:
+  require_authorized_scope: true
+  fail_closed: true
+  max_subnet_addresses: 4096
+  default_timeout_seconds: 120
+
+nmap:
+  executable: "nmap"
+  discovery_enabled: true
+  default_scan_type: "host-discovery"
+
+reporting:
+  default_format: "json"
+  output_directory: "reports"
+
+logging:
+  level: "INFO"
+  output_directory: "logs"
